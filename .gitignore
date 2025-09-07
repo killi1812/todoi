@@ -38,3 +38,4 @@ go.work.sum
 # build files
 bin/
 todoi
+save.json
